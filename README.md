@@ -6,7 +6,7 @@ evaluation, honest baselines, and drift monitoring.
 
 | Market | Data | Question | Status |
 |---|---|---|---|
-| 🇩🇿 Algeria | Private merchant data from [Bizz](#data-and-privacy), a cash-on-delivery SaaS; the public repo runs on synthetic data with the same schema | Which orders will be refused or returned? | Pipeline + audit method; real results stay private |
+| 🇩🇿 Algeria | Private merchant data from [Bizz](https://github.com/fvlekk/bizz-showcase), a cash-on-delivery SaaS; the public repo runs on synthetic data with the same schema | Which orders will be refused or returned? | Pipeline + audit method; real results stay private |
 | 🇧🇷 Brazil | [Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) public dataset (96k delivered orders) | Will this order arrive after its promised date? | Full modeling + walk-forward evaluation |
 | 🇫🇷 France | Synthetic B2C fashion orders, calibrated on public French figures | Returns and uncollected parcels | Market module + Power BI demo |
 
@@ -71,7 +71,7 @@ src/order_analytics/
   synthetic.py      synthetic Bizz-shaped data · synthetic_fr.py (calibrated FR data)
   export_powerbi.py star schema (CSV) for Power BI
 powerbi/            DAX measures + validated colour theme
-tests/              46 tests (leakage, calendars, calibration, drift, analysis)
+tests/              47 tests (leakage, calendars, calibration, drift, analysis)
 ```
 
 ## Run it
