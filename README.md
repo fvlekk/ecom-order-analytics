@@ -71,7 +71,7 @@ src/order_analytics/
   synthetic.py      synthetic Bizz-shaped data · synthetic_fr.py (calibrated FR data)
   export_powerbi.py star schema (CSV) for Power BI
 powerbi/            DAX measures + validated colour theme
-tests/              46 tests (leakage, calendars, calibration, drift, analysis)
+tests/              47 tests (leakage, calendars, calibration, drift, analysis)
 ```
 
 ## Run it
